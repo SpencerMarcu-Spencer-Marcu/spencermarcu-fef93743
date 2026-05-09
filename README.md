@@ -1,4 +1,4 @@
-@spencermarcu
+@spencermarcuFind me on GitHub: [@SPENCERMARCU](https://github.com/SPENCERMARCU)
 ## Extract your PDF text-highlights into Obsidian
 
 This plugin allows you to **extract highlighted and underlined text from your PDFs** into a markdown file in your Obsidian vault.
